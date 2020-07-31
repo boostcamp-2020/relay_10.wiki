@@ -83,8 +83,10 @@ ex)데이터 예시
 ([https://developers.google.com/web/fundamentals/media/capturing-images?hl=ko](https://developers.google.com/web/fundamentals/media/capturing-images?hl=ko))
 
 -   사진 유사도 측정
-	> 1.  Microsoft Azure Face API 얼굴 확인 기능: 인자로 받은 두 사진에 대한 두 얼굴이 같은 사람의 것일 가능성을 확인하고 신뢰도 점수를 반환한다.([https://azure.microsoft.com/ko-kr/services/cognitive-services/face/](https://azure.microsoft.com/ko-kr/services/cognitive-services/face/))
+	> 1.  Microsoft Azure Face API 얼굴 확인 기능: 인자로 받은 두 사진에 대한 두 얼굴이 같은 사람의 것일 가능성을 확인하고 신뢰도 점수를 반환한다.
+([https://azure.microsoft.com/ko-kr/services/cognitive-services/face/](https://azure.microsoft.com/ko-kr/services/cognitive-services/face/))
 	> 2.  Open CV Library 활용: Open CV의 library 기능을 활용하여, 이미지에 있는 사람의 유사도를 비교할 수 있다. 하지만 이를 위한 알고리즘은 직접 구현하여야 한다.
+
 ([https://opencv.org/](https://opencv.org/))
 
   
